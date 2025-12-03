@@ -1,1 +1,2 @@
 # QRNG
+In this mini project I built a Quantum Random Number Generator that outputs a list of qubits (either 1 or 0) on the basis that we input a 0 qubit every time. Th list can be converted into a binary number that can then be converted into a decimal number weherby every digit of the decimal number is randomly generated. This application of transmitting quantum information through a circuit was inspired by the CHSH game which uses more complex quantum circuits to transmit information from Alice to Bob. 
